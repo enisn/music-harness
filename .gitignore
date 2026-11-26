@@ -1,0 +1,7 @@
+__pycache__/
+*.pyc
+renders/*.wav
+renders/*.ogg
+renders/*.mp3
+*.tmp.wav
+.DS_Store

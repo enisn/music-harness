@@ -1,0 +1,594 @@
+{
+  "schema_version": 1,
+  "description": "Built-in 100% CC0 1.0 Public Domain acoustic instrument registry for music-harness.",
+  "instruments": {
+    "dombra_tokpe": {
+      "type": "multisampler",
+      "category": "plucked",
+      "license": "CC0 1.0",
+      "source": "Freesound CC0 nylon plucks sculpted for dry pear-wood Kazakh dombra / Altai topshuur resonance",
+      "tags": ["dombra", "topshuur", "lute", "plucked", "nomadic", "rhythmic"],
+      "trim_thresh": 0.05,
+      "norm_rms": 0.22,
+      "sustain_loop": false,
+      "eq": {
+        "hp_hz": 195.0,
+        "lp_hz": 6000.0,
+        "bells": [[250.0, 1.2, -5.5], [740.0, 1.8, 4.0], [1450.0, 1.5, 1.5], [2450.0, 2.0, 3.0]]
+      },
+      "zones": [
+        [45.000, "builtin/plucked/nylon_lute/361576_2_A.wav"],
+        [47.955, "builtin/plucked/nylon_lute/361573_3_C.wav"],
+        [50.969, "builtin/plucked/nylon_lute/361580_3_Eb.wav"],
+        [52.037, "builtin/plucked/nylon_lute/353474_3_E_mf.wav"],
+        [54.028, "builtin/plucked/nylon_lute/361579_3_Gb.wav"],
+        [57.039, "builtin/plucked/nylon_lute/361574_3_A.wav"],
+        [59.955, "builtin/plucked/nylon_lute/361577_4_C.wav"],
+        [62.969, "builtin/plucked/nylon_lute/361582_4_Eb.wav"],
+        [66.028, "builtin/plucked/nylon_lute/361581_4_Gb.wav"],
+        [71.057, "builtin/plucked/nylon_lute/352731_4_B.wav"],
+        [72.058, "builtin/plucked/nylon_lute/361584_5_C.wav"],
+        [74.969, "builtin/plucked/nylon_lute/361586_5_Eb.wav"]
+      ]
+    },
+    "dombra_warm": {
+      "type": "multisampler",
+      "category": "plucked",
+      "license": "CC0 1.0",
+      "source": "Freesound CC0 nylon plucks sculpted for warm acoustic lute / calm ambient accompaniment",
+      "tags": ["dombra", "lute", "acoustic", "nylon", "warm", "plucked"],
+      "trim_thresh": 0.04,
+      "norm_rms": 0.21,
+      "sustain_loop": false,
+      "eq": {
+        "hp_hz": 130.0,
+        "lp_hz": 7200.0,
+        "bells": [[240.0, 1.2, -3.0], [620.0, 1.6, 2.8], [2200.0, 1.6, 1.4]]
+      },
+      "zones": [
+        [45.000, "builtin/plucked/nylon_lute/361576_2_A.wav"],
+        [47.955, "builtin/plucked/nylon_lute/361573_3_C.wav"],
+        [50.969, "builtin/plucked/nylon_lute/361580_3_Eb.wav"],
+        [52.037, "builtin/plucked/nylon_lute/353474_3_E_mf.wav"],
+        [54.028, "builtin/plucked/nylon_lute/361579_3_Gb.wav"],
+        [57.039, "builtin/plucked/nylon_lute/361574_3_A.wav"],
+        [59.955, "builtin/plucked/nylon_lute/361577_4_C.wav"],
+        [62.969, "builtin/plucked/nylon_lute/361582_4_Eb.wav"],
+        [66.028, "builtin/plucked/nylon_lute/361581_4_Gb.wav"],
+        [71.057, "builtin/plucked/nylon_lute/352731_4_B.wav"],
+        [72.058, "builtin/plucked/nylon_lute/361584_5_C.wav"],
+        [74.969, "builtin/plucked/nylon_lute/361586_5_Eb.wav"]
+      ]
+    },
+    "strumstick": {
+      "type": "multisampler",
+      "category": "plucked",
+      "license": "CC0 1.0",
+      "source": "Versilian Studios Community Sample Library (VCSL) Strumstick",
+      "tags": ["strumstick", "lute", "shimmer", "plucked", "folk"],
+      "trim_thresh": 0.04,
+      "norm_rms": 0.16,
+      "sustain_loop": false,
+      "eq": {
+        "hp_hz": 160.0,
+        "lp_hz": 5500.0,
+        "bells": [[2400.0, 1.4, -2.5]]
+      },
+      "zones": [
+        [50.05, "builtin/plucked/strumstick/Strumstick_Finger_Str1_Main_D2_vl2_rr1.wav"],
+        [52.03, "builtin/plucked/strumstick/Strumstick_Finger_Str1_Main_E2_vl2_rr1.wav"],
+        [57.03, "builtin/plucked/strumstick/Strumstick_Finger_Str2_Main_A2_vl2_rr1.wav"],
+        [59.04, "builtin/plucked/strumstick/Strumstick_Finger_Str2_Main_B2_vl2_rr1.wav"],
+        [62.03, "builtin/plucked/strumstick/Strumstick_Finger_Str2_Main_D3_vl2_rr1.wav"],
+        [64.00, "builtin/plucked/strumstick/Strumstick_Finger_Str3_Main_E3_vl2_rr1.wav"],
+        [67.03, "builtin/plucked/strumstick/Strumstick_Finger_Str3_Main_G3_vl2_rr1.wav"],
+        [69.00, "builtin/plucked/strumstick/Strumstick_Finger_Str3_Main_A3_vl2_rr1.wav"],
+        [74.02, "builtin/plucked/strumstick/Strumstick_Finger_Str3_Main_D4_vl2_rr1.wav"]
+      ]
+    },
+    "morin_lead": {
+      "type": "multisampler",
+      "category": "bowed",
+      "license": "CC0 1.0",
+      "source": "Freesound CC0 lyrical Erhu sculpted for trapezoid Morin Khuur resonance",
+      "tags": ["morin_khuur", "erhu", "fiddle", "bowed", "lead", "lyrical"],
+      "trim_thresh": 0.03,
+      "norm_rms": 0.20,
+      "sustain_loop": true,
+      "eq": {
+        "hp_hz": 150.0,
+        "lp_hz": 7200.0,
+        "bells": [[340.0, 1.2, 3.0], [1950.0, 2.0, -3.2], [4200.0, 1.4, 1.0]]
+      },
+      "zones": [
+        [62.00, "builtin/bowed/erhu/467479_001-Erhu_D4.wav"],
+        [65.00, "builtin/bowed/erhu/467478_002-Erhu-F4.wav"],
+        [68.00, "builtin/bowed/erhu/467477_003-Erhu-G#4.wav"],
+        [70.98, "builtin/bowed/erhu/467476_004-Erhu-B4.wav"],
+        [74.04, "builtin/bowed/erhu/467483_005-Erhu-D5.wav"],
+        [77.03, "builtin/bowed/erhu/467482_006-Erhu-F5.wav"]
+      ]
+    },
+    "kobyz": {
+      "type": "multisampler",
+      "category": "bowed",
+      "license": "CC0 1.0",
+      "source": "Freesound CC0 raw horsehair spike-fiddle sculpted for Kazakh Kobyz / gritty morin khuur",
+      "tags": ["kobyz", "fiddle", "bowed", "gritty", "shamanic", "lead"],
+      "trim_thresh": 0.03,
+      "norm_rms": 0.20,
+      "sustain_loop": true,
+      "eq": {
+        "hp_hz": 130.0,
+        "lp_hz": 5800.0,
+        "bells": [[260.0, 1.0, 4.2], [1750.0, 1.8, -3.8], [3200.0, 1.5, -1.5]]
+      },
+      "zones": [
+        [62.03, "builtin/bowed/erhu/569841_#1_Erhu_D3.wav"],
+        [67.88, "builtin/bowed/erhu/569840_#2_Erhu_G#3.wav"],
+        [71.98, "builtin/bowed/erhu/569839_#3_Erhu_C4.wav"],
+        [76.00, "builtin/bowed/erhu/569838_#4_Erhu_E4.wav"]
+      ]
+    },
+    "igil_bow_grit": {
+      "type": "multisampler",
+      "category": "bowed",
+      "license": "CC0 1.0",
+      "source": "Freesound CC0 Erhu low register shaped for baritone Igil horsehair bow texture",
+      "tags": ["igil", "bowed", "baritone", "layer"],
+      "trim_thresh": 0.03,
+      "norm_rms": 0.18,
+      "sustain_loop": true,
+      "eq": {
+        "hp_hz": 110.0,
+        "lp_hz": 3600.0,
+        "bells": [[240.0, 1.1, 5.0], [520.0, 1.3, 2.0], [1750.0, 1.3, -6.5], [2700.0, 1.5, -5.0]]
+      },
+      "zones": [
+        [62.03, "builtin/bowed/erhu/569841_#1_Erhu_D3.wav"],
+        [62.00, "builtin/bowed/erhu/467479_001-Erhu_D4.wav"],
+        [65.00, "builtin/bowed/erhu/467478_002-Erhu-F4.wav"]
+      ]
+    },
+    "igil_body": {
+      "type": "multisampler",
+      "category": "bowed",
+      "license": "CC0 1.0",
+      "source": "Freesound CC0 stereo cello section shaped for baritone Igil / cello warm mid-low body",
+      "tags": ["igil", "cello", "bowed", "baritone", "layer"],
+      "trim_thresh": 0.03,
+      "norm_rms": 0.22,
+      "sustain_loop": true,
+      "eq": {
+        "hp_hz": 90.0,
+        "lp_hz": 3200.0,
+        "bells": [[260.0, 1.2, 2.5], [900.0, 1.4, -2.0]]
+      },
+      "zones": [
+        [47.030, "builtin/bowed/cello/372815_Cello_Section_-_vibrato_sustain_-_B2_(su.wav"],
+        [50.025, "builtin/bowed/cello/372819_Cello_Section_-_vibrato_sustain_-_D3_(su.wav"],
+        [53.000, "builtin/bowed/cello/372824_Cello_Section_-_vibrato_sustain_-_E#3_(s.wav"],
+        [57.000, "builtin/bowed/cello/372814_Cello_Section_-_vibrato_sustain_-_A3_(su.wav"],
+        [60.000, "builtin/bowed/cello/372818_Cello_Section_-_vibrato_sustain_-_C4_(su.wav"]
+      ]
+    },
+    "ikh_khuur": {
+      "type": "multisampler",
+      "category": "bowed",
+      "license": "CC0 1.0",
+      "source": "Freesound CC0 stereo cello section sculpted dark & deep (55-450 Hz) for Ikh Khuur bass drone",
+      "tags": ["ikh_khuur", "cello", "bass", "drone", "bowed"],
+      "trim_thresh": 0.03,
+      "norm_rms": 0.22,
+      "sustain_loop": true,
+      "eq": {
+        "hp_hz": 46.0,
+        "lp_hz": 1800.0,
+        "low_shelf": [140.0, 2.5],
+        "bells": [[420.0, 1.3, -2.0]]
+      },
+      "zones": [
+        [36.000, "builtin/bowed/cello/372817_Cello_Section_-_vibrato_sustain_-_C2_(su.wav"],
+        [39.980, "builtin/bowed/cello/372822_Cello_Section_-_vibrato_sustain_-_E2_(su.wav"],
+        [42.000, "builtin/bowed/cello/372826_Cello_Section_-_vibrato_sustain_-_F#2_(s.wav"],
+        [47.030, "builtin/bowed/cello/372815_Cello_Section_-_vibrato_sustain_-_B2_(su.wav"],
+        [50.025, "builtin/bowed/cello/372819_Cello_Section_-_vibrato_sustain_-_D3_(su.wav"],
+        [53.000, "builtin/bowed/cello/372824_Cello_Section_-_vibrato_sustain_-_E#3_(s.wav"],
+        [57.000, "builtin/bowed/cello/372814_Cello_Section_-_vibrato_sustain_-_A3_(su.wav"]
+      ]
+    },
+    "tsuur": {
+      "type": "multisampler",
+      "category": "winds",
+      "license": "CC0 1.0",
+      "source": "VCSL Bass Recorder + Freesound CC0 Bamboo Flute for breathy wooden Tsuur / end-blown flute",
+      "tags": ["tsuur", "flute", "woodwind", "breathy", "lead"],
+      "trim_thresh": 0.03,
+      "norm_rms": 0.19,
+      "sustain_loop": true,
+      "eq": {
+        "hp_hz": 170.0,
+        "lp_hz": 6800.0,
+        "high_shelf": [3200.0, 2.0],
+        "bells": [[780.0, 1.4, -1.8]]
+      },
+      "zones": [
+        [53.050, "builtin/winds/bass_recorder/BassRecorder_SusVib_F2_rr1_Main.wav"],
+        [55.045, "builtin/winds/bamboo_flute/low_bamboo_flute.wav"],
+        [56.928, "builtin/winds/bass_recorder/BassRecorder_SusVib_A2_rr1_Main.wav"],
+        [59.000, "builtin/winds/bass_recorder/BassRecorder_SusVib_B2_rr1_Main.wav"],
+        [60.058, "builtin/winds/bass_recorder/BassRecorder_SusVib_C3_rr1_Main.wav"],
+        [62.037, "builtin/winds/bass_recorder/BassRecorder_SusVib_D3_rr1_Main.wav"],
+        [63.936, "builtin/winds/bass_recorder/BassRecorder_SusVib_E3_rr1_Main.wav"],
+        [64.970, "builtin/winds/bass_recorder/BassRecorder_SusVib_F3_rr1_Main.wav"],
+        [66.951, "builtin/winds/bass_recorder/BassRecorder_SusVib_G3_rr1_Main.wav"],
+        [68.948, "builtin/winds/bass_recorder/BassRecorder_SusVib_A3_rr1_Main.wav"],
+        [70.956, "builtin/winds/bass_recorder/BassRecorder_SusVib_B3_rr1_Main.wav"],
+        [71.941, "builtin/winds/bass_recorder/BassRecorder_SusVib_C4_rr1_Main.wav"],
+        [74.032, "builtin/winds/bass_recorder/BassRecorder_SusVib_D4_rr1_Main.wav"]
+      ]
+    },
+    "tsuur_breath": {
+      "type": "multisampler",
+      "category": "winds",
+      "license": "CC0 1.0",
+      "source": "Freesound CC0 Bamboo Flute low register for husky, airy wind calls",
+      "tags": ["tsuur", "bamboo_flute", "breathy", "atmospheric"],
+      "trim_thresh": 0.03,
+      "norm_rms": 0.20,
+      "sustain_loop": true,
+      "eq": {
+        "hp_hz": 160.0,
+        "lp_hz": 7200.0
+      },
+      "zones": [
+        [53.179, "builtin/winds/bamboo_flute/bamboo_flute_F.wav"],
+        [55.045, "builtin/winds/bamboo_flute/low_bamboo_flute.wav"]
+      ]
+    },
+    "bd_soft": {
+      "type": "hit_kit",
+      "category": "percussion",
+      "license": "CC0 1.0",
+      "source": "VCSL Concert Bass Drum (soft velocity layer)",
+      "tags": ["drum", "bass_drum", "percussion", "soft"],
+      "norm_pk": 0.85,
+      "eq": { "hp_hz": 38.0, "lp_hz": 650.0 },
+      "files": [
+        "builtin/percussion/bass_drum/BDrumNew_hit_v2_rr1_Sum.wav",
+        "builtin/percussion/bass_drum/BDrumNew_hit_v2_rr2_Sum.wav"
+      ]
+    },
+    "bd_hard": {
+      "type": "hit_kit",
+      "category": "percussion",
+      "license": "CC0 1.0",
+      "source": "VCSL Concert Bass Drum (hard velocity layer)",
+      "tags": ["drum", "bass_drum", "war_drum", "percussion"],
+      "norm_pk": 0.90,
+      "eq": { "hp_hz": 38.0, "lp_hz": 900.0 },
+      "files": [
+        "builtin/percussion/bass_drum/BDrumNew_hit_v3_rr1_Sum.wav",
+        "builtin/percussion/bass_drum/BDrumNew_hit_v3_rr2_Sum.wav",
+        "builtin/percussion/bass_drum/BDrumNew_hit_v5_rr1_Sum.wav"
+      ]
+    },
+    "fd_low": {
+      "type": "hit_kit",
+      "category": "percussion",
+      "license": "CC0 1.0",
+      "source": "VCSL Large Frame Drum (open low hits)",
+      "tags": ["frame_drum", "khengereg", "bendir", "percussion"],
+      "norm_pk": 0.85,
+      "eq": { "hp_hz": 50.0, "lp_hz": 5500.0 },
+      "files": [
+        "builtin/percussion/frame_drum/HDrumL_Hit_v2_rr1_Sum.wav",
+        "builtin/percussion/frame_drum/HDrumL_Hit_v2_rr2_Sum.wav",
+        "builtin/percussion/frame_drum/HDrumL_Hit_v3_rr1_Sum.wav",
+        "builtin/percussion/frame_drum/HDrumL_Hit_v3_rr2_Sum.wav"
+      ]
+    },
+    "fd_muted": {
+      "type": "hit_kit",
+      "category": "percussion",
+      "license": "CC0 1.0",
+      "source": "VCSL Frame Drum (muted hits)",
+      "tags": ["frame_drum", "khengereg", "muted", "percussion"],
+      "norm_pk": 0.72,
+      "eq": { "hp_hz": 95.0, "lp_hz": 5500.0 },
+      "files": [
+        "builtin/percussion/frame_drum/HDrumL_HitMuted_v2_rr1_Sum.wav",
+        "builtin/percussion/frame_drum/HDrumL_HitMuted_v2_rr2_Sum.wav",
+        "builtin/percussion/frame_drum/HDrumS_HitMuted_v2_rr1_Sum.wav",
+        "builtin/percussion/frame_drum/HDrumS_HitMuted_v3_rr1_Sum.wav"
+      ]
+    },
+    "fd_rim": {
+      "type": "hit_kit",
+      "category": "percussion",
+      "license": "CC0 1.0",
+      "source": "VCSL Frame Drum (high/hand rim hits)",
+      "tags": ["frame_drum", "khengereg", "rim", "tek", "percussion"],
+      "norm_pk": 0.72,
+      "eq": { "hp_hz": 120.0, "lp_hz": 6800.0 },
+      "files": [
+        "builtin/percussion/frame_drum/HDrumS_Hit_v2_rr1_Sum.wav",
+        "builtin/percussion/frame_drum/HDrumS_Hit_v2_rr2_Sum.wav",
+        "builtin/percussion/frame_drum/HDrumS_Hand_v1_rr1_Sum.wav",
+        "builtin/percussion/frame_drum/HDrumL_Hand_rr1_Sum.wav"
+      ]
+    },
+    "wood_tap": {
+      "type": "hit_kit",
+      "category": "percussion",
+      "license": "CC0 1.0",
+      "source": "VCSL Small Muted Frame Drum high-passed for wooden lute body knock",
+      "tags": ["wood_tap", "lute_body", "percussion"],
+      "norm_pk": 0.55,
+      "eq": { "hp_hz": 450.0, "lp_hz": 4200.0 },
+      "files": [
+        "builtin/percussion/frame_drum/HDrumS_HitMuted_v2_rr1_Sum.wav",
+        "builtin/percussion/frame_drum/HDrumS_HitMuted_v2_rr2_Sum.wav"
+      ]
+    },
+    "shaker_d": {
+      "type": "hit_kit",
+      "category": "percussion",
+      "license": "CC0 1.0",
+      "source": "VCSL Small Shaker (down strokes)",
+      "tags": ["shaker", "percussion"],
+      "norm_pk": 0.65,
+      "eq": { "hp_hz": 1200.0, "lp_hz": 11000.0 },
+      "files": [
+        "builtin/percussion/shakers/Mid_ShakerLowFaster_Down_rr1.wav",
+        "builtin/percussion/shakers/Mid_ShakerLowFaster_Down_rr2.wav",
+        "builtin/percussion/shakers/Mid_ShakerHighFaster_Down_rr1.wav"
+      ]
+    },
+    "shaker_u": {
+      "type": "hit_kit",
+      "category": "percussion",
+      "license": "CC0 1.0",
+      "source": "VCSL Small Shaker (up strokes)",
+      "tags": ["shaker", "percussion"],
+      "norm_pk": 0.58,
+      "eq": { "hp_hz": 1400.0, "lp_hz": 11000.0 },
+      "files": [
+        "builtin/percussion/shakers/Mid_ShakerLowFaster_Up_rr1.wav",
+        "builtin/percussion/shakers/Mid_ShakerLowFaster_Up_rr2.wav",
+        "builtin/percussion/shakers/Mid_ShakerHighFaster_Up_rr1.wav"
+      ]
+    },
+    "shaker_big": {
+      "type": "hit_kit",
+      "category": "percussion",
+      "license": "CC0 1.0",
+      "source": "VCSL Large Shaker",
+      "tags": ["shaker", "percussion"],
+      "norm_pk": 0.62,
+      "eq": { "hp_hz": 900.0, "lp_hz": 9500.0 },
+      "files": [
+        "builtin/percussion/shakers/LShaker_Shake1D_rr2_Mid.wav",
+        "builtin/percussion/shakers/LShaker_Shake1U_rr1_Mid.wav"
+      ]
+    },
+    "ovoo_bell": {
+      "type": "hit_kit",
+      "category": "percussion",
+      "license": "CC0 1.0",
+      "source": "VCSL Nepalese Bronze Bell",
+      "tags": ["bell", "bronze", "chime", "percussion"],
+      "norm_pk": 0.75,
+      "eq": { "hp_hz": 300.0, "lp_hz": 9000.0 },
+      "files": [
+        "builtin/percussion/bells/HB_1.wav",
+        "builtin/percussion/bells/HB_3.wav"
+      ]
+    },
+    "khomus_d2": {
+      "type": "hit_kit",
+      "category": "jawharp",
+      "license": "CC0 1.0",
+      "source": "FreePats Nivkh Jaw Harp (native 68.3 Hz tuned +125c to exact D2 = 73.42 Hz)",
+      "tags": ["khomus", "jaw_harp", "d2", "rhythmic"],
+      "norm_pk": 0.48,
+      "pitch_ratio": 1.074905,
+      "max_sec": 0.42,
+      "decay_tau": 0.17,
+      "eq": { "hp_hz": 85.0, "lp_hz": 3600.0, "bells": [[1850.0, 1.5, -1.0]] },
+      "files": [
+        "builtin/jawharp/jaw_harp1.wav",
+        "builtin/jawharp/jaw_harp2.wav",
+        "builtin/jawharp/jaw_harp4.wav",
+        "builtin/jawharp/jaw_harp5.wav",
+        "builtin/jawharp/jaw_harp6.wav",
+        "builtin/jawharp/jaw_harp8.wav",
+        "builtin/jawharp/jaw_harp10.wav",
+        "builtin/jawharp/jaw_harp15.wav",
+        "builtin/jawharp/jaw_harp16.wav"
+      ]
+    },
+    "khomus_c2": {
+      "type": "hit_kit",
+      "category": "jawharp",
+      "license": "CC0 1.0",
+      "source": "FreePats Nivkh Jaw Harp (native 68.3 Hz tuned -75c to exact C2 = 65.41 Hz)",
+      "tags": ["khomus", "jaw_harp", "c2", "rhythmic"],
+      "norm_pk": 0.48,
+      "pitch_ratio": 0.957628,
+      "max_sec": 0.45,
+      "decay_tau": 0.19,
+      "eq": { "hp_hz": 70.0, "lp_hz": 3600.0, "bells": [[1850.0, 1.5, -1.0]] },
+      "files": [
+        "builtin/jawharp/jaw_harp1.wav",
+        "builtin/jawharp/jaw_harp3.wav",
+        "builtin/jawharp/jaw_harp4.wav",
+        "builtin/jawharp/jaw_harp18.wav",
+        "builtin/jawharp/jaw_harp23.wav",
+        "builtin/jawharp/jaw_harp24.wav"
+      ]
+    },
+    "v_karg_chest": {
+      "type": "natural_phrase",
+      "category": "vocals",
+      "license": "CC0 1.0",
+      "source": "Freesound CC0 732443 Kargyraa chest chant (best at D2 / C2)",
+      "tags": ["throat", "kargyraa", "vocal", "bass"],
+      "file": "builtin/vocals/throat/732443_Kargyraa_Throat_Chant_Singing_Lower_Register_Vocal_Folds.wav",
+      "start_sec": 0.55,
+      "end_sec": 8.9,
+      "native_midi": 37.26,
+      "norm_rms": 0.24,
+      "eq": { "hp_hz": 58.0, "lp_hz": 2300.0, "bells": [[147.0, 1.4, 2.0]] }
+    },
+    "v_karg_swell": {
+      "type": "natural_phrase",
+      "category": "vocals",
+      "license": "CC0 1.0",
+      "source": "Freesound CC0 732443 Kargyraa smooth mid-breath swell (best at D2 / C2)",
+      "tags": ["throat", "kargyraa", "vocal", "swell"],
+      "file": "builtin/vocals/throat/732443_Kargyraa_Throat_Chant_Singing_Lower_Register_Vocal_Folds.wav",
+      "start_sec": 2.10,
+      "end_sec": 8.9,
+      "native_midi": 37.26,
+      "norm_rms": 0.22,
+      "eq": { "hp_hz": 58.0, "lp_hz": 1900.0, "bells": [[147.0, 1.4, 1.5]] }
+    },
+    "v_karg_battle": {
+      "type": "natural_phrase",
+      "category": "vocals",
+      "license": "CC0 1.0",
+      "source": "Freesound CC0 732443 Kargyraa fierce low chest roar (best at D2 / C2)",
+      "tags": ["throat", "kargyraa", "vocal", "battle"],
+      "file": "builtin/vocals/throat/732443_Kargyraa_Throat_Chant_Singing_Lower_Register_Vocal_Folds.wav",
+      "start_sec": 0.70,
+      "end_sec": 7.2,
+      "native_midi": 37.26,
+      "norm_rms": 0.26,
+      "eq": { "hp_hz": 62.0, "lp_hz": 2100.0, "bells": [[147.0, 1.3, 3.0], [420.0, 1.4, 2.0]] }
+    },
+    "v_karg_silky": {
+      "type": "natural_phrase",
+      "category": "vocals",
+      "license": "CC0 1.0",
+      "source": "Freesound CC0 220058 silky contemplative Kargyraa (best at A2 / G2)",
+      "tags": ["throat", "kargyraa", "vocal", "contemplative"],
+      "file": "builtin/vocals/throat/220058_kargyraa.wav",
+      "start_sec": 0.90,
+      "end_sec": 10.6,
+      "native_midi": 46.02,
+      "norm_rms": 0.22,
+      "eq": { "hp_hz": 85.0, "lp_hz": 3200.0, "bells": [[220.0, 1.5, 1.8]] }
+    },
+    "v_cave_p2": {
+      "type": "natural_phrase",
+      "category": "vocals",
+      "license": "CC0 1.0",
+      "source": "Freesound CC0 816640 Throat Singing in a Cave Phrase 2 (best at A2 / G2)",
+      "tags": ["throat", "cave", "vocal"],
+      "file": "builtin/vocals/throat/816640_Throat_Singing_in_a_Cave.wav",
+      "start_sec": 8.6,
+      "end_sec": 19.0,
+      "native_midi": 43.15,
+      "norm_rms": 0.21,
+      "eq": { "hp_hz": 90.0, "lp_hz": 3400.0, "bells": [[1500.0, 1.4, -2.5]] }
+    },
+    "v_cave_p3": {
+      "type": "natural_phrase",
+      "category": "vocals",
+      "license": "CC0 1.0",
+      "source": "Freesound CC0 816640 Throat Singing in a Cave Phrase 3 (best at A2 / G2)",
+      "tags": ["throat", "cave", "vocal"],
+      "file": "builtin/vocals/throat/816640_Throat_Singing_in_a_Cave.wav",
+      "start_sec": 20.1,
+      "end_sec": 27.2,
+      "native_midi": 43.04,
+      "norm_rms": 0.21,
+      "eq": { "hp_hz": 90.0, "lp_hz": 3400.0, "bells": [[1500.0, 1.4, -2.5]] }
+    },
+    "v_khoomei_d4": {
+      "type": "natural_phrase",
+      "category": "vocals",
+      "license": "CC0 1.0",
+      "source": "Freesound CC0 240916 Khoomei overtone singing (pitch strictly down, e.g. D4 / C4)",
+      "tags": ["throat", "khoomei", "overtone", "vocal"],
+      "file": "builtin/vocals/throat/240916_Overtone_singing_-Khoomei.wav",
+      "start_sec": 0.2,
+      "end_sec": 6.2,
+      "native_midi": 65.94,
+      "norm_rms": 0.18,
+      "eq": { "hp_hz": 180.0, "lp_hz": 4400.0, "bells": [[2300.0, 1.5, -2.5]] }
+    },
+    "v_sygyt_d3": {
+      "type": "natural_phrase",
+      "category": "vocals",
+      "license": "CC0 1.0",
+      "source": "Freesound CC0 240915 Sygyt overtone whistle (pitch strictly down, e.g. D3 / C3)",
+      "tags": ["throat", "sygyt", "overtone", "vocal"],
+      "file": "builtin/vocals/throat/240915_Overtone_singing_-Sygyt.wav",
+      "start_sec": 0.2,
+      "end_sec": 7.6,
+      "native_midi": 55.04,
+      "norm_rms": 0.17,
+      "eq": { "hp_hz": 260.0, "lp_hz": 6400.0 }
+    },
+    "ocean_wind": {
+      "type": "ambient",
+      "category": "ambient",
+      "license": "CC0 1.0",
+      "source": "VCSL Ocean Drum sustain shaped into organic steppe wind / grass sweep",
+      "tags": ["wind", "ambient", "atmosphere"],
+      "file": "builtin/ambient/OceanDrum_Sus_1_Mid.wav",
+      "norm_rms": 0.12,
+      "eq": { "hp_hz": 180.0, "lp_hz": 5200.0 }
+    },
+    "hooves_dirt": {
+      "type": "ambient",
+      "category": "ambient",
+      "license": "CC0 1.0",
+      "source": "Freesound CC0 muffled horse hooves on dirt (clean rhythmic slice 4.2s..15.2s)",
+      "tags": ["hooves", "cavalry", "ambient", "rhythmic"],
+      "file": "builtin/ambient/muffled_hooves_dirt.wav",
+      "start_sec": 4.2,
+      "end_sec": 15.2,
+      "norm_rms": 0.14,
+      "eq": { "hp_hz": 140.0, "lp_hz": 3200.0 }
+    },
+    "ir_steppe": {
+      "type": "impulse_response",
+      "category": "reverb",
+      "license": "CC0 1.0",
+      "source": "CC0 stereo room IR sculpted into warm open acoustic space",
+      "tags": ["reverb", "ir", "open"],
+      "file": "builtin/impulse_responses/dining_room_ir.wav",
+      "max_sec": 1.50,
+      "decay_tau": 0.58,
+      "hp_hz": 150.0,
+      "lp_hz": 4200.0
+    },
+    "ir_winter": {
+      "type": "impulse_response",
+      "category": "reverb",
+      "license": "CC0 1.0",
+      "source": "CC0 stereo room IR sculpted into cold cavernous hall space",
+      "tags": ["reverb", "ir", "wide", "hall"],
+      "file": "builtin/impulse_responses/empty_room_ir.wav",
+      "max_sec": 1.40,
+      "decay_tau": 0.68,
+      "hp_hz": 140.0,
+      "lp_hz": 3600.0
+    },
+    "ir_tight": {
+      "type": "impulse_response",
+      "category": "reverb",
+      "license": "CC0 1.0",
+      "source": "CC0 stereo room IR sculpted into tight, punchy dry studio room",
+      "tags": ["reverb", "ir", "tight", "combat"],
+      "file": "builtin/impulse_responses/back_room_ir.wav",
+      "max_sec": 0.95,
+      "decay_tau": 0.34,
+      "hp_hz": 160.0,
+      "lp_hz": 4800.0
+    }
+  }
+}
