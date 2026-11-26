@@ -1,0 +1,141 @@
+source	id	file	author	license	url	notes
+VCSL		builtin/ambient/OceanDrum_Sus_1_Mid.wav	Versilian Studios (Samuel Gossner)	CC0 1.0	https://github.com/sgossner/VCSL	OceanDrum_Sus_1_Mid.wav
+Freesound	479698	builtin/ambient/muffled_hooves_dirt.wav	craigsmith	CC0 1.0	https://freesound.org/s/479698/	R13-26-Horse Muffled Hooves on Dirt.wav (matched by name+duration)
+Freesound	372814	builtin/bowed/cello/372814_Cello_Section_-_vibrato_sustain_-_A3_(su.wav	sgossner	CC0 1.0	https://freesound.org/s/372814/	Cello Section - vibrato sustain - A3 (susvib_A2_v1_1.wav)
+Freesound	372815	builtin/bowed/cello/372815_Cello_Section_-_vibrato_sustain_-_B2_(su.wav	sgossner	CC0 1.0	https://freesound.org/s/372815/	Cello Section - vibrato sustain - B2 (susvib_B1_v1_1.wav)
+Freesound	372817	builtin/bowed/cello/372817_Cello_Section_-_vibrato_sustain_-_C2_(su.wav	sgossner	CC0 1.0	https://freesound.org/s/372817/	Cello Section - vibrato sustain - C2 (susvib_C1_v1_1.wav)
+Freesound	372818	builtin/bowed/cello/372818_Cello_Section_-_vibrato_sustain_-_C4_(su.wav	sgossner	CC0 1.0	https://freesound.org/s/372818/	Cello Section - vibrato sustain - C4 (susvib_C3_v1_1.wav)
+Freesound	372819	builtin/bowed/cello/372819_Cello_Section_-_vibrato_sustain_-_D3_(su.wav	sgossner	CC0 1.0	https://freesound.org/s/372819/	Cello Section - vibrato sustain - D3 (susvib_D2_v1_1.wav)
+Freesound	372822	builtin/bowed/cello/372822_Cello_Section_-_vibrato_sustain_-_E2_(su.wav	sgossner	CC0 1.0	https://freesound.org/s/372822/	Cello Section - vibrato sustain - E2 (susvib_E1_v1_2.wav)
+Freesound	372824	builtin/bowed/cello/372824_Cello_Section_-_vibrato_sustain_-_E#3_(s.wav	sgossner	CC0 1.0	https://freesound.org/s/372824/	Cello Section - vibrato sustain - E#3 (susvib_F2_v1_1.wav)
+Freesound	372826	builtin/bowed/cello/372826_Cello_Section_-_vibrato_sustain_-_F#2_(s.wav	sgossner	CC0 1.0	https://freesound.org/s/372826/	Cello Section - vibrato sustain - F#2 (susvib_G1_v1_1.wav)
+Freesound	467476	builtin/bowed/erhu/467476_004-Erhu-B4.wav	tarane468	CC0 1.0	https://freesound.org/s/467476/	004-Erhu-B4.wav
+Freesound	467477	builtin/bowed/erhu/467477_003-Erhu-G#4.wav	tarane468	CC0 1.0	https://freesound.org/s/467477/	003-Erhu-G#4.wav
+Freesound	467478	builtin/bowed/erhu/467478_002-Erhu-F4.wav	tarane468	CC0 1.0	https://freesound.org/s/467478/	002-Erhu-F4.wav
+Freesound	467479	builtin/bowed/erhu/467479_001-Erhu_D4.wav	tarane468	CC0 1.0	https://freesound.org/s/467479/	001-Erhu D4.wav
+Freesound	467482	builtin/bowed/erhu/467482_006-Erhu-F5.wav	tarane468	CC0 1.0	https://freesound.org/s/467482/	006-Erhu-F5.wav
+Freesound	467483	builtin/bowed/erhu/467483_005-Erhu-D5.wav	tarane468	CC0 1.0	https://freesound.org/s/467483/	005-Erhu-D5.wav
+Freesound	569838	builtin/bowed/erhu/569838_#4_Erhu_E4.wav	tarane468	CC0 1.0	https://freesound.org/s/569838/	#4 Erhu E4.wav
+Freesound	569839	builtin/bowed/erhu/569839_#3_Erhu_C4.wav	tarane468	CC0 1.0	https://freesound.org/s/569839/	#3 Erhu C4.wav
+Freesound	569840	builtin/bowed/erhu/569840_#2_Erhu_G#3.wav	tarane468	CC0 1.0	https://freesound.org/s/569840/	#2 Erhu G#3.wav
+Freesound	569841	builtin/bowed/erhu/569841_#1_Erhu_D3.wav	tarane468	CC0 1.0	https://freesound.org/s/569841/	#1 Erhu D3.wav
+Freesound	645081	builtin/impulse_responses/back_room_ir.wav	KenMix	CC0 1.0	https://freesound.org/s/645081/	Back Room 2.flac (matched by name+duration)
+Freesound	645086	builtin/impulse_responses/dining_room_ir.wav	KenMix	CC0 1.0	https://freesound.org/s/645086/	Dining Room.flac (matched by name+duration)
+Freesound	724239	builtin/impulse_responses/empty_room_ir.wav	djericmark	CC0 1.0	https://freesound.org/s/724239/	Empty Room 10x8ft Angled To Wall (matched by name+duration)
+FreePats	jaw-harp-20200606	builtin/jawharp/jaw_harp1.wav	Eugene Vlaskin (with Michail Chayka)	CC0 1.0	https://freepats.zenvoid.org/Ethnic/jaw-harp.html	FreePats Jaw Harp
+FreePats	jaw-harp-20200606	builtin/jawharp/jaw_harp10.wav	Eugene Vlaskin (with Michail Chayka)	CC0 1.0	https://freepats.zenvoid.org/Ethnic/jaw-harp.html	FreePats Jaw Harp
+FreePats	jaw-harp-20200606	builtin/jawharp/jaw_harp11.wav	Eugene Vlaskin (with Michail Chayka)	CC0 1.0	https://freepats.zenvoid.org/Ethnic/jaw-harp.html	FreePats Jaw Harp
+FreePats	jaw-harp-20200606	builtin/jawharp/jaw_harp12.wav	Eugene Vlaskin (with Michail Chayka)	CC0 1.0	https://freepats.zenvoid.org/Ethnic/jaw-harp.html	FreePats Jaw Harp
+FreePats	jaw-harp-20200606	builtin/jawharp/jaw_harp13.wav	Eugene Vlaskin (with Michail Chayka)	CC0 1.0	https://freepats.zenvoid.org/Ethnic/jaw-harp.html	FreePats Jaw Harp
+FreePats	jaw-harp-20200606	builtin/jawharp/jaw_harp14.wav	Eugene Vlaskin (with Michail Chayka)	CC0 1.0	https://freepats.zenvoid.org/Ethnic/jaw-harp.html	FreePats Jaw Harp
+FreePats	jaw-harp-20200606	builtin/jawharp/jaw_harp15.wav	Eugene Vlaskin (with Michail Chayka)	CC0 1.0	https://freepats.zenvoid.org/Ethnic/jaw-harp.html	FreePats Jaw Harp
+FreePats	jaw-harp-20200606	builtin/jawharp/jaw_harp16.wav	Eugene Vlaskin (with Michail Chayka)	CC0 1.0	https://freepats.zenvoid.org/Ethnic/jaw-harp.html	FreePats Jaw Harp
+FreePats	jaw-harp-20200606	builtin/jawharp/jaw_harp17.wav	Eugene Vlaskin (with Michail Chayka)	CC0 1.0	https://freepats.zenvoid.org/Ethnic/jaw-harp.html	FreePats Jaw Harp
+FreePats	jaw-harp-20200606	builtin/jawharp/jaw_harp18.wav	Eugene Vlaskin (with Michail Chayka)	CC0 1.0	https://freepats.zenvoid.org/Ethnic/jaw-harp.html	FreePats Jaw Harp
+FreePats	jaw-harp-20200606	builtin/jawharp/jaw_harp19.wav	Eugene Vlaskin (with Michail Chayka)	CC0 1.0	https://freepats.zenvoid.org/Ethnic/jaw-harp.html	FreePats Jaw Harp
+FreePats	jaw-harp-20200606	builtin/jawharp/jaw_harp2.wav	Eugene Vlaskin (with Michail Chayka)	CC0 1.0	https://freepats.zenvoid.org/Ethnic/jaw-harp.html	FreePats Jaw Harp
+FreePats	jaw-harp-20200606	builtin/jawharp/jaw_harp20.wav	Eugene Vlaskin (with Michail Chayka)	CC0 1.0	https://freepats.zenvoid.org/Ethnic/jaw-harp.html	FreePats Jaw Harp
+FreePats	jaw-harp-20200606	builtin/jawharp/jaw_harp21.wav	Eugene Vlaskin (with Michail Chayka)	CC0 1.0	https://freepats.zenvoid.org/Ethnic/jaw-harp.html	FreePats Jaw Harp
+FreePats	jaw-harp-20200606	builtin/jawharp/jaw_harp22.wav	Eugene Vlaskin (with Michail Chayka)	CC0 1.0	https://freepats.zenvoid.org/Ethnic/jaw-harp.html	FreePats Jaw Harp
+FreePats	jaw-harp-20200606	builtin/jawharp/jaw_harp23.wav	Eugene Vlaskin (with Michail Chayka)	CC0 1.0	https://freepats.zenvoid.org/Ethnic/jaw-harp.html	FreePats Jaw Harp
+FreePats	jaw-harp-20200606	builtin/jawharp/jaw_harp24.wav	Eugene Vlaskin (with Michail Chayka)	CC0 1.0	https://freepats.zenvoid.org/Ethnic/jaw-harp.html	FreePats Jaw Harp
+FreePats	jaw-harp-20200606	builtin/jawharp/jaw_harp25.wav	Eugene Vlaskin (with Michail Chayka)	CC0 1.0	https://freepats.zenvoid.org/Ethnic/jaw-harp.html	FreePats Jaw Harp
+FreePats	jaw-harp-20200606	builtin/jawharp/jaw_harp26.wav	Eugene Vlaskin (with Michail Chayka)	CC0 1.0	https://freepats.zenvoid.org/Ethnic/jaw-harp.html	FreePats Jaw Harp
+FreePats	jaw-harp-20200606	builtin/jawharp/jaw_harp27.wav	Eugene Vlaskin (with Michail Chayka)	CC0 1.0	https://freepats.zenvoid.org/Ethnic/jaw-harp.html	FreePats Jaw Harp
+FreePats	jaw-harp-20200606	builtin/jawharp/jaw_harp28.wav	Eugene Vlaskin (with Michail Chayka)	CC0 1.0	https://freepats.zenvoid.org/Ethnic/jaw-harp.html	FreePats Jaw Harp
+FreePats	jaw-harp-20200606	builtin/jawharp/jaw_harp29.wav	Eugene Vlaskin (with Michail Chayka)	CC0 1.0	https://freepats.zenvoid.org/Ethnic/jaw-harp.html	FreePats Jaw Harp
+FreePats	jaw-harp-20200606	builtin/jawharp/jaw_harp3.wav	Eugene Vlaskin (with Michail Chayka)	CC0 1.0	https://freepats.zenvoid.org/Ethnic/jaw-harp.html	FreePats Jaw Harp
+FreePats	jaw-harp-20200606	builtin/jawharp/jaw_harp30.wav	Eugene Vlaskin (with Michail Chayka)	CC0 1.0	https://freepats.zenvoid.org/Ethnic/jaw-harp.html	FreePats Jaw Harp
+FreePats	jaw-harp-20200606	builtin/jawharp/jaw_harp31.wav	Eugene Vlaskin (with Michail Chayka)	CC0 1.0	https://freepats.zenvoid.org/Ethnic/jaw-harp.html	FreePats Jaw Harp
+FreePats	jaw-harp-20200606	builtin/jawharp/jaw_harp32.wav	Eugene Vlaskin (with Michail Chayka)	CC0 1.0	https://freepats.zenvoid.org/Ethnic/jaw-harp.html	FreePats Jaw Harp
+FreePats	jaw-harp-20200606	builtin/jawharp/jaw_harp33.wav	Eugene Vlaskin (with Michail Chayka)	CC0 1.0	https://freepats.zenvoid.org/Ethnic/jaw-harp.html	FreePats Jaw Harp
+FreePats	jaw-harp-20200606	builtin/jawharp/jaw_harp34.wav	Eugene Vlaskin (with Michail Chayka)	CC0 1.0	https://freepats.zenvoid.org/Ethnic/jaw-harp.html	FreePats Jaw Harp
+FreePats	jaw-harp-20200606	builtin/jawharp/jaw_harp35.wav	Eugene Vlaskin (with Michail Chayka)	CC0 1.0	https://freepats.zenvoid.org/Ethnic/jaw-harp.html	FreePats Jaw Harp
+FreePats	jaw-harp-20200606	builtin/jawharp/jaw_harp36.wav	Eugene Vlaskin (with Michail Chayka)	CC0 1.0	https://freepats.zenvoid.org/Ethnic/jaw-harp.html	FreePats Jaw Harp
+FreePats	jaw-harp-20200606	builtin/jawharp/jaw_harp37.wav	Eugene Vlaskin (with Michail Chayka)	CC0 1.0	https://freepats.zenvoid.org/Ethnic/jaw-harp.html	FreePats Jaw Harp
+FreePats	jaw-harp-20200606	builtin/jawharp/jaw_harp38.wav	Eugene Vlaskin (with Michail Chayka)	CC0 1.0	https://freepats.zenvoid.org/Ethnic/jaw-harp.html	FreePats Jaw Harp
+FreePats	jaw-harp-20200606	builtin/jawharp/jaw_harp39.wav	Eugene Vlaskin (with Michail Chayka)	CC0 1.0	https://freepats.zenvoid.org/Ethnic/jaw-harp.html	FreePats Jaw Harp
+FreePats	jaw-harp-20200606	builtin/jawharp/jaw_harp4.wav	Eugene Vlaskin (with Michail Chayka)	CC0 1.0	https://freepats.zenvoid.org/Ethnic/jaw-harp.html	FreePats Jaw Harp
+FreePats	jaw-harp-20200606	builtin/jawharp/jaw_harp40.wav	Eugene Vlaskin (with Michail Chayka)	CC0 1.0	https://freepats.zenvoid.org/Ethnic/jaw-harp.html	FreePats Jaw Harp
+FreePats	jaw-harp-20200606	builtin/jawharp/jaw_harp41.wav	Eugene Vlaskin (with Michail Chayka)	CC0 1.0	https://freepats.zenvoid.org/Ethnic/jaw-harp.html	FreePats Jaw Harp
+FreePats	jaw-harp-20200606	builtin/jawharp/jaw_harp42.wav	Eugene Vlaskin (with Michail Chayka)	CC0 1.0	https://freepats.zenvoid.org/Ethnic/jaw-harp.html	FreePats Jaw Harp
+FreePats	jaw-harp-20200606	builtin/jawharp/jaw_harp43.wav	Eugene Vlaskin (with Michail Chayka)	CC0 1.0	https://freepats.zenvoid.org/Ethnic/jaw-harp.html	FreePats Jaw Harp
+FreePats	jaw-harp-20200606	builtin/jawharp/jaw_harp44.wav	Eugene Vlaskin (with Michail Chayka)	CC0 1.0	https://freepats.zenvoid.org/Ethnic/jaw-harp.html	FreePats Jaw Harp
+FreePats	jaw-harp-20200606	builtin/jawharp/jaw_harp45.wav	Eugene Vlaskin (with Michail Chayka)	CC0 1.0	https://freepats.zenvoid.org/Ethnic/jaw-harp.html	FreePats Jaw Harp
+FreePats	jaw-harp-20200606	builtin/jawharp/jaw_harp46.wav	Eugene Vlaskin (with Michail Chayka)	CC0 1.0	https://freepats.zenvoid.org/Ethnic/jaw-harp.html	FreePats Jaw Harp
+FreePats	jaw-harp-20200606	builtin/jawharp/jaw_harp47.wav	Eugene Vlaskin (with Michail Chayka)	CC0 1.0	https://freepats.zenvoid.org/Ethnic/jaw-harp.html	FreePats Jaw Harp
+FreePats	jaw-harp-20200606	builtin/jawharp/jaw_harp48.wav	Eugene Vlaskin (with Michail Chayka)	CC0 1.0	https://freepats.zenvoid.org/Ethnic/jaw-harp.html	FreePats Jaw Harp
+FreePats	jaw-harp-20200606	builtin/jawharp/jaw_harp5.wav	Eugene Vlaskin (with Michail Chayka)	CC0 1.0	https://freepats.zenvoid.org/Ethnic/jaw-harp.html	FreePats Jaw Harp
+FreePats	jaw-harp-20200606	builtin/jawharp/jaw_harp6.wav	Eugene Vlaskin (with Michail Chayka)	CC0 1.0	https://freepats.zenvoid.org/Ethnic/jaw-harp.html	FreePats Jaw Harp
+FreePats	jaw-harp-20200606	builtin/jawharp/jaw_harp7.wav	Eugene Vlaskin (with Michail Chayka)	CC0 1.0	https://freepats.zenvoid.org/Ethnic/jaw-harp.html	FreePats Jaw Harp
+FreePats	jaw-harp-20200606	builtin/jawharp/jaw_harp8.wav	Eugene Vlaskin (with Michail Chayka)	CC0 1.0	https://freepats.zenvoid.org/Ethnic/jaw-harp.html	FreePats Jaw Harp
+FreePats	jaw-harp-20200606	builtin/jawharp/jaw_harp9.wav	Eugene Vlaskin (with Michail Chayka)	CC0 1.0	https://freepats.zenvoid.org/Ethnic/jaw-harp.html	FreePats Jaw Harp
+VCSL		builtin/percussion/bass_drum/BDrumNew_hit_v2_rr1_Sum.wav	Versilian Studios (Samuel Gossner)	CC0 1.0	https://github.com/sgossner/VCSL	BDrumNew_hit_v2_rr1_Sum.wav
+VCSL		builtin/percussion/bass_drum/BDrumNew_hit_v2_rr2_Sum.wav	Versilian Studios (Samuel Gossner)	CC0 1.0	https://github.com/sgossner/VCSL	BDrumNew_hit_v2_rr2_Sum.wav
+VCSL		builtin/percussion/bass_drum/BDrumNew_hit_v3_rr1_Sum.wav	Versilian Studios (Samuel Gossner)	CC0 1.0	https://github.com/sgossner/VCSL	BDrumNew_hit_v3_rr1_Sum.wav
+VCSL		builtin/percussion/bass_drum/BDrumNew_hit_v3_rr2_Sum.wav	Versilian Studios (Samuel Gossner)	CC0 1.0	https://github.com/sgossner/VCSL	BDrumNew_hit_v3_rr2_Sum.wav
+VCSL		builtin/percussion/bass_drum/BDrumNew_hit_v5_rr1_Sum.wav	Versilian Studios (Samuel Gossner)	CC0 1.0	https://github.com/sgossner/VCSL	BDrumNew_hit_v5_rr1_Sum.wav
+VCSL		builtin/percussion/bells/HB_1.wav	Versilian Studios (Samuel Gossner)	CC0 1.0	https://github.com/sgossner/VCSL	HB_1.wav
+VCSL		builtin/percussion/bells/HB_3.wav	Versilian Studios (Samuel Gossner)	CC0 1.0	https://github.com/sgossner/VCSL	HB_3.wav
+VCSL		builtin/percussion/frame_drum/HDrumL_Hand_rr1_Sum.wav	Versilian Studios (Samuel Gossner)	CC0 1.0	https://github.com/sgossner/VCSL	HDrumL_Hand_rr1_Sum.wav
+VCSL		builtin/percussion/frame_drum/HDrumL_HitMuted_v2_rr1_Sum.wav	Versilian Studios (Samuel Gossner)	CC0 1.0	https://github.com/sgossner/VCSL	HDrumL_HitMuted_v2_rr1_Sum.wav
+VCSL		builtin/percussion/frame_drum/HDrumL_HitMuted_v2_rr2_Sum.wav	Versilian Studios (Samuel Gossner)	CC0 1.0	https://github.com/sgossner/VCSL	HDrumL_HitMuted_v2_rr2_Sum.wav
+VCSL		builtin/percussion/frame_drum/HDrumL_Hit_v2_rr1_Sum.wav	Versilian Studios (Samuel Gossner)	CC0 1.0	https://github.com/sgossner/VCSL	HDrumL_Hit_v2_rr1_Sum.wav
+VCSL		builtin/percussion/frame_drum/HDrumL_Hit_v2_rr2_Sum.wav	Versilian Studios (Samuel Gossner)	CC0 1.0	https://github.com/sgossner/VCSL	HDrumL_Hit_v2_rr2_Sum.wav
+VCSL		builtin/percussion/frame_drum/HDrumL_Hit_v3_rr1_Sum.wav	Versilian Studios (Samuel Gossner)	CC0 1.0	https://github.com/sgossner/VCSL	HDrumL_Hit_v3_rr1_Sum.wav
+VCSL		builtin/percussion/frame_drum/HDrumL_Hit_v3_rr2_Sum.wav	Versilian Studios (Samuel Gossner)	CC0 1.0	https://github.com/sgossner/VCSL	HDrumL_Hit_v3_rr2_Sum.wav
+VCSL		builtin/percussion/frame_drum/HDrumS_Hand_v1_rr1_Sum.wav	Versilian Studios (Samuel Gossner)	CC0 1.0	https://github.com/sgossner/VCSL	HDrumS_Hand_v1_rr1_Sum.wav
+VCSL		builtin/percussion/frame_drum/HDrumS_HitMuted_v2_rr1_Sum.wav	Versilian Studios (Samuel Gossner)	CC0 1.0	https://github.com/sgossner/VCSL	HDrumS_HitMuted_v2_rr1_Sum.wav
+VCSL		builtin/percussion/frame_drum/HDrumS_HitMuted_v2_rr2_Sum.wav	Versilian Studios (Samuel Gossner)	CC0 1.0	https://github.com/sgossner/VCSL	HDrumS_HitMuted_v2_rr2_Sum.wav
+VCSL		builtin/percussion/frame_drum/HDrumS_HitMuted_v3_rr1_Sum.wav	Versilian Studios (Samuel Gossner)	CC0 1.0	https://github.com/sgossner/VCSL	HDrumS_HitMuted_v3_rr1_Sum.wav
+VCSL		builtin/percussion/frame_drum/HDrumS_Hit_v2_rr1_Sum.wav	Versilian Studios (Samuel Gossner)	CC0 1.0	https://github.com/sgossner/VCSL	HDrumS_Hit_v2_rr1_Sum.wav
+VCSL		builtin/percussion/frame_drum/HDrumS_Hit_v2_rr2_Sum.wav	Versilian Studios (Samuel Gossner)	CC0 1.0	https://github.com/sgossner/VCSL	HDrumS_Hit_v2_rr2_Sum.wav
+VCSL		builtin/percussion/shakers/LShaker_Shake1D_rr2_Mid.wav	Versilian Studios (Samuel Gossner)	CC0 1.0	https://github.com/sgossner/VCSL	LShaker_Shake1D_rr2_Mid.wav
+VCSL		builtin/percussion/shakers/LShaker_Shake1U_rr1_Mid.wav	Versilian Studios (Samuel Gossner)	CC0 1.0	https://github.com/sgossner/VCSL	LShaker_Shake1U_rr1_Mid.wav
+VCSL		builtin/percussion/shakers/Mid_ShakerHighFaster_Down_rr1.wav	Versilian Studios (Samuel Gossner)	CC0 1.0	https://github.com/sgossner/VCSL	Mid_ShakerHighFaster_Down_rr1.wav
+VCSL		builtin/percussion/shakers/Mid_ShakerHighFaster_Up_rr1.wav	Versilian Studios (Samuel Gossner)	CC0 1.0	https://github.com/sgossner/VCSL	Mid_ShakerHighFaster_Up_rr1.wav
+VCSL		builtin/percussion/shakers/Mid_ShakerLowFaster_Down_rr1.wav	Versilian Studios (Samuel Gossner)	CC0 1.0	https://github.com/sgossner/VCSL	Mid_ShakerLowFaster_Down_rr1.wav
+VCSL		builtin/percussion/shakers/Mid_ShakerLowFaster_Down_rr2.wav	Versilian Studios (Samuel Gossner)	CC0 1.0	https://github.com/sgossner/VCSL	Mid_ShakerLowFaster_Down_rr2.wav
+VCSL		builtin/percussion/shakers/Mid_ShakerLowFaster_Up_rr1.wav	Versilian Studios (Samuel Gossner)	CC0 1.0	https://github.com/sgossner/VCSL	Mid_ShakerLowFaster_Up_rr1.wav
+VCSL		builtin/percussion/shakers/Mid_ShakerLowFaster_Up_rr2.wav	Versilian Studios (Samuel Gossner)	CC0 1.0	https://github.com/sgossner/VCSL	Mid_ShakerLowFaster_Up_rr2.wav
+Freesound	352731	builtin/plucked/nylon_lute/352731_4_B.wav	j_e_f_f_g	CC0 1.0	https://freesound.org/s/352731/	4_B.wav
+Freesound	353474	builtin/plucked/nylon_lute/353474_3_E_mf.wav	j_e_f_f_g	CC0 1.0	https://freesound.org/s/353474/	3_E_mf.wav
+Freesound	361573	builtin/plucked/nylon_lute/361573_3_C.wav	j_e_f_f_g	CC0 1.0	https://freesound.org/s/361573/	3_C.wav
+Freesound	361574	builtin/plucked/nylon_lute/361574_3_A.wav	j_e_f_f_g	CC0 1.0	https://freesound.org/s/361574/	3_A.wav
+Freesound	361576	builtin/plucked/nylon_lute/361576_2_A.wav	j_e_f_f_g	CC0 1.0	https://freesound.org/s/361576/	2_A.wav
+Freesound	361577	builtin/plucked/nylon_lute/361577_4_C.wav	j_e_f_f_g	CC0 1.0	https://freesound.org/s/361577/	4_C.wav
+Freesound	361579	builtin/plucked/nylon_lute/361579_3_Gb.wav	j_e_f_f_g	CC0 1.0	https://freesound.org/s/361579/	3_Gb.wav
+Freesound	361580	builtin/plucked/nylon_lute/361580_3_Eb.wav	j_e_f_f_g	CC0 1.0	https://freesound.org/s/361580/	3_Eb.wav
+Freesound	361581	builtin/plucked/nylon_lute/361581_4_Gb.wav	j_e_f_f_g	CC0 1.0	https://freesound.org/s/361581/	4_Gb.wav
+Freesound	361582	builtin/plucked/nylon_lute/361582_4_Eb.wav	j_e_f_f_g	CC0 1.0	https://freesound.org/s/361582/	4_Eb.wav
+Freesound	361584	builtin/plucked/nylon_lute/361584_5_C.wav	j_e_f_f_g	CC0 1.0	https://freesound.org/s/361584/	5_C.wav
+Freesound	361586	builtin/plucked/nylon_lute/361586_5_Eb.wav	j_e_f_f_g	CC0 1.0	https://freesound.org/s/361586/	5_Eb.wav
+VCSL		builtin/plucked/strumstick/Strumstick_Finger_Str1_Main_D2_vl2_rr1.wav	Versilian Studios (Samuel Gossner)	CC0 1.0	https://github.com/sgossner/VCSL	Strumstick_Finger_Str1_Main_D2_vl2_rr1.wav
+VCSL		builtin/plucked/strumstick/Strumstick_Finger_Str1_Main_E2_vl2_rr1.wav	Versilian Studios (Samuel Gossner)	CC0 1.0	https://github.com/sgossner/VCSL	Strumstick_Finger_Str1_Main_E2_vl2_rr1.wav
+VCSL		builtin/plucked/strumstick/Strumstick_Finger_Str2_Main_A2_vl2_rr1.wav	Versilian Studios (Samuel Gossner)	CC0 1.0	https://github.com/sgossner/VCSL	Strumstick_Finger_Str2_Main_A2_vl2_rr1.wav
+VCSL		builtin/plucked/strumstick/Strumstick_Finger_Str2_Main_B2_vl2_rr1.wav	Versilian Studios (Samuel Gossner)	CC0 1.0	https://github.com/sgossner/VCSL	Strumstick_Finger_Str2_Main_B2_vl2_rr1.wav
+VCSL		builtin/plucked/strumstick/Strumstick_Finger_Str2_Main_D3_vl2_rr1.wav	Versilian Studios (Samuel Gossner)	CC0 1.0	https://github.com/sgossner/VCSL	Strumstick_Finger_Str2_Main_D3_vl2_rr1.wav
+VCSL		builtin/plucked/strumstick/Strumstick_Finger_Str3_Main_A3_vl2_rr1.wav	Versilian Studios (Samuel Gossner)	CC0 1.0	https://github.com/sgossner/VCSL	Strumstick_Finger_Str3_Main_A3_vl2_rr1.wav
+VCSL		builtin/plucked/strumstick/Strumstick_Finger_Str3_Main_D4_vl2_rr1.wav	Versilian Studios (Samuel Gossner)	CC0 1.0	https://github.com/sgossner/VCSL	Strumstick_Finger_Str3_Main_D4_vl2_rr1.wav
+VCSL		builtin/plucked/strumstick/Strumstick_Finger_Str3_Main_E3_vl2_rr1.wav	Versilian Studios (Samuel Gossner)	CC0 1.0	https://github.com/sgossner/VCSL	Strumstick_Finger_Str3_Main_E3_vl2_rr1.wav
+VCSL		builtin/plucked/strumstick/Strumstick_Finger_Str3_Main_G3_vl2_rr1.wav	Versilian Studios (Samuel Gossner)	CC0 1.0	https://github.com/sgossner/VCSL	Strumstick_Finger_Str3_Main_G3_vl2_rr1.wav
+Freesound	220058	builtin/vocals/throat/220058_kargyraa.wav	Hjaarlmarch	CC0 1.0	https://freesound.org/s/220058/	kargyraa Throat Singing
+Freesound	240915	builtin/vocals/throat/240915_Overtone_singing_-Sygyt.wav	nemaavla	CC0 1.0	https://freesound.org/s/240915/	Overtone singing -Sygyt.wav
+Freesound	240916	builtin/vocals/throat/240916_Overtone_singing_-Khoomei.wav	nemaavla	CC0 1.0	https://freesound.org/s/240916/	Overtone singing -Khoomei.wav
+Freesound	240917	builtin/vocals/throat/240917_Overtone_singing_-Kargyraa.wav	nemaavla	CC0 1.0	https://freesound.org/s/240917/	Overtone singing -Kargyraa.wav
+Freesound	732443	builtin/vocals/throat/732443_Kargyraa_Throat_Chant_Singing_Lower_Register_Vocal_Folds.wav	Hjaarlmarch	CC0 1.0	https://freesound.org/s/732443/	Kargyraa Throat Chant/Singing (Lower Register Vocal Folds)
+Freesound	816640	builtin/vocals/throat/816640_Throat_Singing_in_a_Cave.wav	ItsThatRoboGuy	CC0 1.0	https://freesound.org/s/816640/	Throat Singing in a Cave
+Freesound	558123	builtin/winds/bamboo_flute/bamboo_flute_F.wav	Johnnie_Holiday	CC0 1.0	https://freesound.org/s/558123/	Bamboo flute (F).wav (matched by name+duration)
+Freesound	659915	builtin/winds/bamboo_flute/low_bamboo_flute.wav	PanPiper5	CC0 1.0	https://freesound.org/s/659915/	Low Bamboo Flute.wav (matched by name+duration)
+VCSL		builtin/winds/bass_recorder/BassRecorder_SusVib_A2_rr1_Main.wav	Versilian Studios (Samuel Gossner)	CC0 1.0	https://github.com/sgossner/VCSL	BassRecorder_SusVib_A2_rr1_Main.wav
+VCSL		builtin/winds/bass_recorder/BassRecorder_SusVib_A3_rr1_Main.wav	Versilian Studios (Samuel Gossner)	CC0 1.0	https://github.com/sgossner/VCSL	BassRecorder_SusVib_A3_rr1_Main.wav
+VCSL		builtin/winds/bass_recorder/BassRecorder_SusVib_B2_rr1_Main.wav	Versilian Studios (Samuel Gossner)	CC0 1.0	https://github.com/sgossner/VCSL	BassRecorder_SusVib_B2_rr1_Main.wav
+VCSL		builtin/winds/bass_recorder/BassRecorder_SusVib_B3_rr1_Main.wav	Versilian Studios (Samuel Gossner)	CC0 1.0	https://github.com/sgossner/VCSL	BassRecorder_SusVib_B3_rr1_Main.wav
+VCSL		builtin/winds/bass_recorder/BassRecorder_SusVib_C3_rr1_Main.wav	Versilian Studios (Samuel Gossner)	CC0 1.0	https://github.com/sgossner/VCSL	BassRecorder_SusVib_C3_rr1_Main.wav
+VCSL		builtin/winds/bass_recorder/BassRecorder_SusVib_C4_rr1_Main.wav	Versilian Studios (Samuel Gossner)	CC0 1.0	https://github.com/sgossner/VCSL	BassRecorder_SusVib_C4_rr1_Main.wav
+VCSL		builtin/winds/bass_recorder/BassRecorder_SusVib_D3_rr1_Main.wav	Versilian Studios (Samuel Gossner)	CC0 1.0	https://github.com/sgossner/VCSL	BassRecorder_SusVib_D3_rr1_Main.wav
+VCSL		builtin/winds/bass_recorder/BassRecorder_SusVib_D4_rr1_Main.wav	Versilian Studios (Samuel Gossner)	CC0 1.0	https://github.com/sgossner/VCSL	BassRecorder_SusVib_D4_rr1_Main.wav
+VCSL		builtin/winds/bass_recorder/BassRecorder_SusVib_E3_rr1_Main.wav	Versilian Studios (Samuel Gossner)	CC0 1.0	https://github.com/sgossner/VCSL	BassRecorder_SusVib_E3_rr1_Main.wav
+VCSL		builtin/winds/bass_recorder/BassRecorder_SusVib_F2_rr1_Main.wav	Versilian Studios (Samuel Gossner)	CC0 1.0	https://github.com/sgossner/VCSL	BassRecorder_SusVib_F2_rr1_Main.wav
+VCSL		builtin/winds/bass_recorder/BassRecorder_SusVib_F3_rr1_Main.wav	Versilian Studios (Samuel Gossner)	CC0 1.0	https://github.com/sgossner/VCSL	BassRecorder_SusVib_F3_rr1_Main.wav
+VCSL		builtin/winds/bass_recorder/BassRecorder_SusVib_G3_rr1_Main.wav	Versilian Studios (Samuel Gossner)	CC0 1.0	https://github.com/sgossner/VCSL	BassRecorder_SusVib_G3_rr1_Main.wav

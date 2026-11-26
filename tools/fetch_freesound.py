@@ -7,7 +7,6 @@ to instruments/CREDITS.tsv!
 Token lookup order:
   1. $FREESOUND_TOKEN environment variable
   2. ~/.config/music-harness/freesound.token
-  3. ~/.config/steppe-kings-soundtrack/freesound.token
 
 Examples:
   python3 tools/fetch_freesound.py --search "oud note" --limit 10
@@ -31,7 +30,6 @@ def get_token():
         return os.environ["FREESOUND_TOKEN"].strip()
     for p in (
         os.path.expanduser("~/.config/music-harness/freesound.token"),
-        os.path.expanduser("~/.config/steppe-kings-soundtrack/freesound.token"),
     ):
         if os.path.exists(p):
             with open(p, "r", encoding="utf-8") as f:
@@ -71,7 +69,7 @@ def cmd_download(ids, dest):
     os.makedirs(dest, exist_ok=True)
     if not os.path.exists(CREDITS_TSV):
         with open(CREDITS_TSV, "w", encoding="utf-8") as f:
-            f.write("id\tfile\tauthor\tlicense\turl\n")
+            f.write("source\tid\tfile\tauthor\tlicense\turl\tnotes\n")
 
     for sid in ids:
         info = fs_json(
@@ -98,7 +96,8 @@ def cmd_download(ids, dest):
         )
         os.remove(tmp_mp3)
         with open(CREDITS_TSV, "a", encoding="utf-8") as f:
-            f.write(f"{sid}\t{os.path.relpath(out_wav, HARNESS_ROOT)}\t{info['username']}\tCC0 1.0\t{info.get('url', '')}\n")
+            rel = os.path.relpath(out_wav, os.path.join(HARNESS_ROOT, "instruments"))
+            f.write(f"Freesound\t{sid}\t{rel}\t{info['username']}\tCC0 1.0\t{info.get('url', '')}\t{info['name']}\n")
 
     print(f"\nDone! Next step (calibrate & emit custom manifest):")
     print(f"  python3 tools/analyze_sample.py {dest}/*.wav --emit-json {os.path.basename(dest)} --out {dest}/manifest.json")

@@ -1,6 +1,6 @@
 # Composition, Mixing & DSP Cookbook
 
-Proven techniques distilled from `steppe-kings-soundtrack`, `nomadic-drunken-sailor`, and `nomadic-katibim`.
+Proven techniques distilled from several nomadic/folk soundtrack productions built with this harness.
 
 ---
 
