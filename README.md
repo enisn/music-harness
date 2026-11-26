@@ -1,5 +1,12 @@
 # `music-harness` — Real-Instrument Acoustic Music Production Harness
 
+[![License: MIT](https://img.shields.io/badge/code-MIT-blue.svg)](LICENSE)
+[![Assets: CC0 1.0](https://img.shields.io/badge/assets-CC0%201.0-lightgrey.svg)](LICENSE-ASSETS.md)
+[![Python 3.10+](https://img.shields.io/badge/python-3.10%2B-3776AB.svg?logo=python&logoColor=white)](https://www.python.org/)
+[![NumPy](https://img.shields.io/badge/NumPy-only-013243.svg?logo=numpy&logoColor=white)](https://numpy.org/)
+[![FFmpeg](https://img.shields.io/badge/FFmpeg-required-007808.svg?logo=ffmpeg&logoColor=white)](https://ffmpeg.org/)
+[![Agent friendly](https://img.shields.io/badge/AI%20agents-AGENTS.md-8A2BE2.svg)](AGENTS.md)
+
 A standalone, AI-agent-friendly Python music production harness for composing, mixing, mastering, and QC-testing real-instrument acoustic music using pure NumPy + `ffmpeg` (zero DAWs, zero SoundFonts required, zero AI-synthesized audio artifacts).
 
 All **35 built-in instruments, percussion kits, natural vocal phrases, ambient beds, and stereo room impulse responses** are **100% CC0 1.0 (Public Domain)** and pitch-calibrated to A=440 Hz.
@@ -8,13 +15,46 @@ All **35 built-in instruments, percussion kits, natural vocal phrases, ambient b
 
 ## Requirements
 
-- Python 3.10+ with `numpy`
-- `ffmpeg` (with `libvorbis` and `libmp3lame`)
+No DAW (LMMS, Reaper, Ardour…), SoundFont player or MIDI synth is needed. Everything is rendered in Python: NumPy does the sampling, mixing and DSP, and the `ffmpeg` command-line tool handles decoding, OGG/MP3 encoding and EBU R128 loudness measurement.
+
+| Requirement | Why |
+|---|---|
+| Python 3.10+ | Runs the harness |
+| `numpy` | All DSP and mixing |
+| `ffmpeg` with `libvorbis`, `libmp3lame` and the `ebur128` filter | Audio I/O, OGG/MP3 export, LUFS / true-peak QC |
+
+## Installation
+
+```bash
+git clone https://github.com/enisn/music-harness.git
+cd music-harness
+python3 -m venv .venv && source .venv/bin/activate   # Windows: .venv\Scripts\activate
+pip install -r requirements.txt
+```
+
+Install ffmpeg:
+
+| OS | Command |
+|---|---|
+| Debian / Ubuntu | `sudo apt install ffmpeg` |
+| Fedora | `sudo dnf install ffmpeg` (RPM Fusion) |
+| Arch | `sudo pacman -S ffmpeg` |
+| macOS | `brew install ffmpeg` |
+| Windows | `winget install Gyan.FFmpeg` |
+
+Then check everything is in place:
+
+```bash
+python3 -m harness doctor
+```
 
 ## Quick Start
 
 ```bash
 cd music-harness
+
+# 0. Check prerequisites (Python, numpy, ffmpeg encoders)
+python3 -m harness doctor
 
 # 1. See all built-in + custom CC0 instruments
 python3 -m harness list
@@ -37,13 +77,14 @@ music-harness/
 ├── AGENTS.md                   # Operating manual for AI coding agents
 ├── README.md                   # Overview & quick start
 ├── LICENSE                     # MIT license (code)
+├── requirements.txt            # Python dependencies (numpy)
 ├── LICENSE-ASSETS.md           # Full CC0 1.0 provenance for built-in samples
 ├── harness/
 │   ├── dsp.py                  # FFT EQ, Catmull-Rom resampler, IR convolution, limiter, EBU R128 QC
 │   ├── samplers.py             # MultiSampler, HitKit, NaturalPhraseVoice, AmbientBed
 │   ├── library.py              # Declarative registry loader (builtin + instruments/custom/**)
 │   ├── session.py              # High-level Session API (phrase, lute_stroke, hit, drone, throat, export)
-│   └── __main__.py             # CLI: list | render | qc | verify
+│   └── __main__.py             # CLI: doctor | list | render | qc | verify
 ├── instruments/
 │   ├── CREDITS.tsv             # Per-file source, author, license & URL
 │   ├── registry.json           # Built-in 100% CC0 1.0 calibrated instrument manifest

@@ -6,14 +6,17 @@ This repository is a self-contained, real-instrument acoustic music production h
 
 ## 1. Quick Orientation Commands
 
-Always start by checking available instruments:
+Always start by checking prerequisites and available instruments. This harness does **not** use LMMS, any other DAW, SoundFonts or MIDI synths — do not install or drive them. Everything is Python (NumPy) plus the `ffmpeg` CLI.
 
 ```bash
+python3 -m harness doctor                     # Check Python 3.10+, numpy, ffmpeg + libvorbis/libmp3lame/ebur128
 python3 -m harness list                       # Inspect all built-in + custom instruments
 python3 -m harness verify                     # Verify all instrument files load cleanly
 python3 -m harness render examples/hello_steppe.py
 python3 -m harness qc renders/hello_steppe.wav
 ```
+
+If `doctor` fails: `pip install -r requirements.txt` for numpy; install ffmpeg with the system package manager (`apt install ffmpeg`, `brew install ffmpeg`, `winget install Gyan.FFmpeg`). See the Installation section of `README.md`.
 
 ---
 

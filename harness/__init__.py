@@ -1,19 +1,31 @@
 """
 music-harness — Real-Instrument Acoustic Music Production Harness
+
+Public names are loaded lazily so `python3 -m harness doctor` can run and
+report a missing numpy instead of crashing on import.
 """
 
-from .dsp import SR, note_to_midi, midi_to_hz, hz_to_midi, qc_audio_file
-from .library import InstrumentBank, HARNESS_ROOT, INSTRUMENTS_DIR
-from .session import Session
+import importlib
 
-__all__ = [
-    "SR",
-    "note_to_midi",
-    "midi_to_hz",
-    "hz_to_midi",
-    "qc_audio_file",
-    "InstrumentBank",
-    "Session",
-    "HARNESS_ROOT",
-    "INSTRUMENTS_DIR",
-]
+_EXPORTS = {
+    "SR": "dsp",
+    "note_to_midi": "dsp",
+    "midi_to_hz": "dsp",
+    "hz_to_midi": "dsp",
+    "qc_audio_file": "dsp",
+    "InstrumentBank": "library",
+    "HARNESS_ROOT": "library",
+    "INSTRUMENTS_DIR": "library",
+    "Session": "session",
+}
+
+__all__ = list(_EXPORTS)
+
+
+def __getattr__(name):
+    mod = _EXPORTS.get(name)
+    if mod is None:
+        raise AttributeError(f"module 'harness' has no attribute {name!r}")
+    value = getattr(importlib.import_module(f".{mod}", __name__), name)
+    globals()[name] = value
+    return value
